@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Node
+node_modules/
+# .npm-cache/
+
+# Dataset & Images
+backend/static/images/
+backend/images/
+kaggle_cache/
+backend/kaggle_cache/
+backend/csv_dump.csv
+backend/kaggle_data.csv
+backend/index.faiss*
+backend/index_meta.pkl
+
+# Database
+*.db
+backend/kaggle_cache
+
+# Expo & React Native
+.expo/
+web-build/
+dist/
+npm-debug.log
+yarn-error.log
+*.tsbuildinfo
+
+# ML / HuggingFace / Kaggle Caches
+.hf_cache/
+.kaggle_cache/
+.npm-cache/
+.venv
+hf_cache/
+backend/hf_cache/
+.cache/
+.hf/
+npm-cache/
+mobile-app/.npm-cache

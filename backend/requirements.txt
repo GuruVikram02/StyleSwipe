@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+scikit-learn
+pandas
+numpy
+python-multipart
+requests
+# AI
+fashion-clip
+torch
+faiss-cpu
+Pillow
