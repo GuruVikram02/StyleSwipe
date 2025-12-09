@@ -12,7 +12,7 @@ METADATA_FILE = "backend/static/metadata.json"
 def download_and_import():
     print("Downloading Fashion Product Images (High-Res) from Kaggle...")
     # Download the new dataset
-    path = kagglehub.dataset_download("paramaggarwal/fashion-product-images-dataset")
+    path = kagglehub.dataset_download("paramaggarwal/fashion-product-images-small")
     print("Path to dataset files:", path)
     
     # Structure:
